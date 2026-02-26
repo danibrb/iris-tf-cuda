@@ -7,7 +7,6 @@ import tensorflow as tf
 from sklearn.datasets import load_iris
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler, OneHotEncoder
-import numpy as np
 
 # --- Verify GPU ---
 gpus = tf.config.list_physical_devices('GPU')
